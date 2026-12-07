@@ -69,8 +69,32 @@ body > * {
   background: transparent;
 }
 
-.text-balance {
+.section-heading {
+  margin-top: 0.75rem;
+  font-size: clamp(1.75rem, 1.25rem + 2.2vw, 3rem);
+  font-weight: 900;
+  line-height: 1.25;
   text-wrap: balance;
+  line-break: strict;
+}
+
+.card-heading {
+  font-size: clamp(1.25rem, 1.1rem + 0.65vw, 1.5rem);
+  font-weight: 900;
+  line-height: 1.4;
+  text-wrap: balance;
+  line-break: strict;
+}
+
+.phrase-wrap {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.reading-copy {
+  max-inline-size: 40ic;
+  line-break: strict;
+  text-wrap: pretty;
 }
 
 .hero-photo {
